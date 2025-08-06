@@ -1,0 +1,1235 @@
+{
+  "last_updated": "2025-08-06T19:51:16.180454",
+  "stock_data": [
+    {
+      "source": "finnhub",
+      "price": 225.51,
+      "change": -0.1815,
+      "volume": 1398107.0,
+      "high": 227.05,
+      "low": 224,
+      "open": 226.98,
+      "market_cap": 41613.946983674454,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-06T18:55:12.463454",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.51,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.52,
+      "change": -0.1771,
+      "volume": 1398107.0,
+      "high": 227.05,
+      "low": 224,
+      "open": 226.98,
+      "market_cap": 41613.946983674454,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-06T19:06:25.871035",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.52,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.385,
+      "change": -0.2368,
+      "volume": 1398107.0,
+      "high": 227.05,
+      "low": 224,
+      "open": 226.98,
+      "market_cap": 41613.946983674454,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-06T19:17:41.630015",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.385,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.87,
+      "change": -0.0221,
+      "volume": 1398107.0,
+      "high": 227.05,
+      "low": 224,
+      "open": 226.98,
+      "market_cap": 41613.946983674454,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-06T19:28:52.860008",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.87,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.9451,
+      "change": 0.0111,
+      "volume": 1398107.0,
+      "high": 227.05,
+      "low": 224,
+      "open": 226.98,
+      "market_cap": 41613.946983674454,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-06T19:40:06.668105",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.9451,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.71,
+      "change": -0.093,
+      "volume": 1398107.0,
+      "high": 227.05,
+      "low": 224,
+      "open": 226.98,
+      "market_cap": 41613.946983674454,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-06T19:50:42.784037",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.71,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    }
+  ],
+  "news_data": [
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-06T18:56:08.915570",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-06T18:56:08.915570",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-06T19:07:16.448148",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-06T19:07:16.448148",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-06T19:07:18.700975",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-06T19:07:18.700975",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T19:07:22.593434",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T19:07:22.593434",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Presentation Courtside Report",
+      "description": "August 6, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T19:07:22.593434",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T19:07:22.593434",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T19:07:22.593434",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T19:07:22.593434",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-06T19:07:24.737782",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-06T19:07:24.737782",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-06T19:18:27.803964",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-06T19:18:27.803964",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-06T19:18:30.264541",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-06T19:18:30.264541",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T19:18:34.847870",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T19:18:34.847870",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Presentation Courtside Report",
+      "description": "August 6, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T19:18:34.847870",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T19:18:34.847870",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T19:18:34.847870",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T19:18:34.847870",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-06T19:18:36.109544",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-06T19:18:36.109544",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-06T19:29:41.504932",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-06T19:29:41.504932",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-06T19:29:43.891268",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-06T19:29:43.891268",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T19:29:47.720874",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T19:29:47.720874",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Presentation Courtside Report",
+      "description": "August 6, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T19:29:47.720874",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T19:29:47.720874",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T19:29:47.721871",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T19:29:47.721871",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-06T19:29:49.870941",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-06T19:29:49.870941",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "4 Ways I am Encouraging My 4 Year Old Child to Help Learn Coding and Use Computer",
+      "description": "You are never too old or too young to learn programming.",
+      "url": "https://itsfoss.com/ways-kids-learn-code/",
+      "published_at": "2025-08-05T15:18:21Z",
+      "source_name": "Itsfoss.com",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-06T19:40:11.754750",
+      "sentiment": {
+        "vader_compound": 0.7269,
+        "vader_positive": 0.19,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.81,
+        "textblob_polarity": 0.10000000000000002,
+        "textblob_subjectivity": 0.26666666666666666,
+        "combined_score": 0.41345
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Only 2 days left to save $675 on your TechCrunch Disrupt 2025 ticket",
+      "description": "TechCrunch Disrupt 2025 marks 20 years of driving the startup world forward — and you’ve got just two days left to join the movement and save up to $675 on your ticket. From October 27–29, Moscone West becomes the home base for over 10,000 movers and makers i…",
+      "url": "https://techcrunch.com/2025/08/05/only-2-days-left-to-save-675-on-your-disrupt-2025-ticket/",
+      "published_at": "2025-08-05T14:00:00Z",
+      "source_name": "TechCrunch",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-06T19:40:11.754750",
+      "sentiment": {
+        "vader_compound": 0.8225,
+        "vader_positive": 0.129,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.871,
+        "textblob_polarity": -0.2,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.31125
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "isqx added to PyPI",
+      "description": "Units and quantity kinds defined by ISO/IEC 80000 and other subfields.",
+      "url": "https://pypi.org/project/isqx/",
+      "published_at": "2025-08-05T13:55:03Z",
+      "source_name": "Pypi.org",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-06T19:40:11.754750",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": -0.125,
+        "textblob_subjectivity": 0.375,
+        "combined_score": -0.0625
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Tested: Petcube’s new Fountain pairs anti-bacterial lighting with a wireless design and more for holistic hydration",
+      "description": "Those of us with furry companions always seek out the best ways to provide comfort, whether that is through play, feedings, or more. Petcube has quite a reputation for its interactive tech that is focused on elevating everyday pet essentials, and with the bra…",
+      "url": "http://9to5toys.com/2025/08/05/tested-petcubes-new-fountain/",
+      "published_at": "2025-08-05T13:38:02Z",
+      "source_name": "9to5Toys",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-06T19:40:11.754750",
+      "sentiment": {
+        "vader_compound": 0.8934,
+        "vader_positive": 0.173,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.827,
+        "textblob_polarity": 0.38727272727272727,
+        "textblob_subjectivity": 0.4709090909090909,
+        "combined_score": 0.7403363636363636
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Google Ecommerce SERP Features 2025 Vs. 2024 via @sejournal, @Kevin_Indig",
+      "description": "What’s replacing product grids? This year-over-year analysis of Google’s ecommerce SERPs highlights the rise of AI Overviews, visuals, and disappearing UGC.\nThe post Google Ecommerce SERP Features 2025 Vs. 2024 appeared first on Search Engine Journal.",
+      "url": "https://www.searchenginejournal.com/google-ecommerce-serp-features-2025-vs-2024/552935/",
+      "published_at": "2025-08-05T13:30:33Z",
+      "source_name": "Search Engine Journal",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-06T19:40:11.754750",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.25,
+        "textblob_subjectivity": 0.3333333333333333,
+        "combined_score": 0.125
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Cetera Investment Advisers Has $3.77 Million Stock Position in Take-Two Interactive Software, Inc. (NASDAQ:TTWO)",
+      "description": "Cetera Investment Advisers cut its position in shares of Take-Two Interactive Software, Inc. (NASDAQ:TTWO – Free Report) by 6.3% in the 1st quarter, HoldingsChannel reports. The institutional investor owned 18,164 shares of the company’s stock after selling 1…",
+      "url": "https://www.etfdailynews.com/2025/08/05/cetera-investment-advisers-has-3-77-million-stock-position-in-take-two-interactive-software-inc-nasdaqttwo/",
+      "published_at": "2025-08-05T07:45:02Z",
+      "source_name": "ETF Daily News",
+      "query": "TTWO",
+      "timestamp": "2025-08-06T19:40:15.365312",
+      "sentiment": {
+        "vader_compound": 0.6808,
+        "vader_positive": 0.133,
+        "vader_negative": 0.036,
+        "vader_neutral": 0.83,
+        "textblob_polarity": 0.4,
+        "textblob_subjectivity": 0.8,
+        "combined_score": 0.5404
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Best Video Game Stocks To Follow Today – August 3rd",
+      "description": "Walmart, Target, and Take-Two Interactive Software are the three Video Game stocks to watch today, according to MarketBeat’s stock screener tool. Video game stocks are shares of publicly traded companies that develop, publish or distribute video games, as wel…",
+      "url": "https://www.etfdailynews.com/2025/08/05/best-video-game-stocks-to-follow-today-august-3rd/",
+      "published_at": "2025-08-05T07:34:53Z",
+      "source_name": "ETF Daily News",
+      "query": "TTWO",
+      "timestamp": "2025-08-06T19:40:15.365312",
+      "sentiment": {
+        "vader_compound": 0.7506,
+        "vader_positive": 0.12,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.88,
+        "textblob_polarity": -0.03333333333333335,
+        "textblob_subjectivity": 0.2611111111111111,
+        "combined_score": 0.35863333333333336
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Should You Buy Take-Two Interactive Software (TTWO) Stock Before Aug. 7? Here's What History Says",
+      "description": "In This Article:\nKey Points\n-\nTake-Two is set to publish results for the first quarter of its current fiscal year after the market closes on Aug. 7.\n-\nWhile some previous quarterly reports have resulted in sell-offs, the company's business performance has gen…",
+      "url": "https://biztoc.com/x/9786f0ebfb1ea8a2",
+      "published_at": "2025-08-04T16:54:15Z",
+      "source_name": "Biztoc.com",
+      "query": "TTWO",
+      "timestamp": "2025-08-06T19:40:15.365312",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.020833333333333336,
+        "textblob_subjectivity": 0.47500000000000003,
+        "combined_score": 0.010416666666666668
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Here's How Much $100 Invested In Take-Two Interactive 15 Years Ago Would Be Worth Today",
+      "description": "Take-Two Interactive TTWO has outperformed the market over the past 15 years by 11.2% on an annualized basis producing an average annual return of 23.36%. Currently, Take-Two Interactive has a market capitalization of $40.69 billion.\nBuying $100 In TTWO: If a…",
+      "url": "https://biztoc.com/x/8f5355bbfd216df1",
+      "published_at": "2025-08-04T15:12:57Z",
+      "source_name": "Biztoc.com",
+      "query": "TTWO",
+      "timestamp": "2025-08-06T19:40:15.365312",
+      "sentiment": {
+        "vader_compound": 0.2263,
+        "vader_positive": 0.033,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.967,
+        "textblob_polarity": 0.02,
+        "textblob_subjectivity": 0.27,
+        "combined_score": 0.12315
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Video Game Stocks To Consider – August 2nd",
+      "description": "Walmart, Target, Take-Two Interactive Software, Five Below, and TKO Group are the five Video Game stocks to watch today, according to MarketBeat’s stock screener tool. Video game stocks are shares of publicly traded companies that develop, publish, distribute…",
+      "url": "https://www.etfdailynews.com/2025/08/04/video-game-stocks-to-consider-august-2nd/",
+      "published_at": "2025-08-04T07:07:01Z",
+      "source_name": "ETF Daily News",
+      "query": "TTWO",
+      "timestamp": "2025-08-06T19:40:15.365312",
+      "sentiment": {
+        "vader_compound": 0.296,
+        "vader_positive": 0.047,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.953,
+        "textblob_polarity": -0.24000000000000005,
+        "textblob_subjectivity": 0.25333333333333335,
+        "combined_score": 0.02799999999999997
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-06T19:40:17.363272",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-06T19:40:17.363272",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-06T19:40:19.746373",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-06T19:40:19.746373",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T19:40:24.378973",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T19:40:24.378973",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Presentation Courtside Report",
+      "description": "August 6, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T19:40:24.378973",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T19:40:24.378973",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T19:40:24.378973",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T19:40:24.378973",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-06T19:40:25.858224",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-06T19:40:25.858224",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Here's How Much You Would Have Made Owning Take-Two Interactive Stock In The Last 20 Years",
+      "description": "Take-Two Interactive (NASDAQ:TTWO) has outperformed the market over the past 20 years by 3.18% on an annualized basis producing an average annual return of 11.68%. Currently, Take-Two Interactive has a market capitalization of $41.75 billion. \nBuying $1000 In…",
+      "url": "https://biztoc.com/x/fccbf812783c2f2b",
+      "published_at": "2025-08-05T16:44:29Z",
+      "source_name": "Biztoc.com",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-06T19:50:47.341077",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": -0.039999999999999994,
+        "textblob_subjectivity": 0.2633333333333333,
+        "combined_score": -0.019999999999999997
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "4 Ways I am Encouraging My 4 Year Old Child to Help Learn Coding and Use Computer",
+      "description": "You are never too old or too young to learn programming.",
+      "url": "https://itsfoss.com/ways-kids-learn-code/",
+      "published_at": "2025-08-05T15:18:21Z",
+      "source_name": "Itsfoss.com",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-06T19:50:47.341077",
+      "sentiment": {
+        "vader_compound": 0.7269,
+        "vader_positive": 0.19,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.81,
+        "textblob_polarity": 0.10000000000000002,
+        "textblob_subjectivity": 0.26666666666666666,
+        "combined_score": 0.41345
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Only 2 days left to save $675 on your TechCrunch Disrupt 2025 ticket",
+      "description": "TechCrunch Disrupt 2025 marks 20 years of driving the startup world forward — and you’ve got just two days left to join the movement and save up to $675 on your ticket. From October 27–29, Moscone West becomes the home base for over 10,000 movers and makers i…",
+      "url": "https://techcrunch.com/2025/08/05/only-2-days-left-to-save-675-on-your-disrupt-2025-ticket/",
+      "published_at": "2025-08-05T14:00:00Z",
+      "source_name": "TechCrunch",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-06T19:50:47.341077",
+      "sentiment": {
+        "vader_compound": 0.8225,
+        "vader_positive": 0.129,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.871,
+        "textblob_polarity": -0.2,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.31125
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "isqx added to PyPI",
+      "description": "Units and quantity kinds defined by ISO/IEC 80000 and other subfields.",
+      "url": "https://pypi.org/project/isqx/",
+      "published_at": "2025-08-05T13:55:03Z",
+      "source_name": "Pypi.org",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-06T19:50:47.341077",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": -0.125,
+        "textblob_subjectivity": 0.375,
+        "combined_score": -0.0625
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Tested: Petcube’s new Fountain pairs anti-bacterial lighting with a wireless design and more for holistic hydration",
+      "description": "Those of us with furry companions always seek out the best ways to provide comfort, whether that is through play, feedings, or more. Petcube has quite a reputation for its interactive tech that is focused on elevating everyday pet essentials, and with the bra…",
+      "url": "http://9to5toys.com/2025/08/05/tested-petcubes-new-fountain/",
+      "published_at": "2025-08-05T13:38:02Z",
+      "source_name": "9to5Toys",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-06T19:50:47.341848",
+      "sentiment": {
+        "vader_compound": 0.8934,
+        "vader_positive": 0.173,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.827,
+        "textblob_polarity": 0.38727272727272727,
+        "textblob_subjectivity": 0.4709090909090909,
+        "combined_score": 0.7403363636363636
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Cetera Investment Advisers Has $3.77 Million Stock Position in Take-Two Interactive Software, Inc. (NASDAQ:TTWO)",
+      "description": "Cetera Investment Advisers cut its position in shares of Take-Two Interactive Software, Inc. (NASDAQ:TTWO – Free Report) by 6.3% in the 1st quarter, HoldingsChannel reports. The institutional investor owned 18,164 shares of the company’s stock after selling 1…",
+      "url": "https://www.etfdailynews.com/2025/08/05/cetera-investment-advisers-has-3-77-million-stock-position-in-take-two-interactive-software-inc-nasdaqttwo/",
+      "published_at": "2025-08-05T07:45:02Z",
+      "source_name": "ETF Daily News",
+      "query": "TTWO",
+      "timestamp": "2025-08-06T19:50:51.374992",
+      "sentiment": {
+        "vader_compound": 0.6808,
+        "vader_positive": 0.133,
+        "vader_negative": 0.036,
+        "vader_neutral": 0.83,
+        "textblob_polarity": 0.4,
+        "textblob_subjectivity": 0.8,
+        "combined_score": 0.5404
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Best Video Game Stocks To Follow Today – August 3rd",
+      "description": "Walmart, Target, and Take-Two Interactive Software are the three Video Game stocks to watch today, according to MarketBeat’s stock screener tool. Video game stocks are shares of publicly traded companies that develop, publish or distribute video games, as wel…",
+      "url": "https://www.etfdailynews.com/2025/08/05/best-video-game-stocks-to-follow-today-august-3rd/",
+      "published_at": "2025-08-05T07:34:53Z",
+      "source_name": "ETF Daily News",
+      "query": "TTWO",
+      "timestamp": "2025-08-06T19:50:51.374992",
+      "sentiment": {
+        "vader_compound": 0.7506,
+        "vader_positive": 0.12,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.88,
+        "textblob_polarity": -0.03333333333333335,
+        "textblob_subjectivity": 0.2611111111111111,
+        "combined_score": 0.35863333333333336
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Should You Buy Take-Two Interactive Software (TTWO) Stock Before Aug. 7? Here's What History Says",
+      "description": "In This Article:\nKey Points\n-\nTake-Two is set to publish results for the first quarter of its current fiscal year after the market closes on Aug. 7.\n-\nWhile some previous quarterly reports have resulted in sell-offs, the company's business performance has gen…",
+      "url": "https://biztoc.com/x/9786f0ebfb1ea8a2",
+      "published_at": "2025-08-04T16:54:15Z",
+      "source_name": "Biztoc.com",
+      "query": "TTWO",
+      "timestamp": "2025-08-06T19:50:51.374992",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.020833333333333336,
+        "textblob_subjectivity": 0.47500000000000003,
+        "combined_score": 0.010416666666666668
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Here's How Much $100 Invested In Take-Two Interactive 15 Years Ago Would Be Worth Today",
+      "description": "Take-Two Interactive TTWO has outperformed the market over the past 15 years by 11.2% on an annualized basis producing an average annual return of 23.36%. Currently, Take-Two Interactive has a market capitalization of $40.69 billion.\nBuying $100 In TTWO: If a…",
+      "url": "https://biztoc.com/x/8f5355bbfd216df1",
+      "published_at": "2025-08-04T15:12:57Z",
+      "source_name": "Biztoc.com",
+      "query": "TTWO",
+      "timestamp": "2025-08-06T19:50:51.374992",
+      "sentiment": {
+        "vader_compound": 0.2263,
+        "vader_positive": 0.033,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.967,
+        "textblob_polarity": 0.02,
+        "textblob_subjectivity": 0.27,
+        "combined_score": 0.12315
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-06T19:50:53.398233",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-06T19:50:53.398233",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-06T19:50:55.382047",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-06T19:50:55.382047",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T19:50:59.660657",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T19:50:59.660657",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Presentation Courtside Report",
+      "description": "August 6, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T19:50:59.660657",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T19:50:59.660657",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T19:50:59.660657",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T19:50:59.660657",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-06T19:51:01.599898",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-06T19:51:01.599898",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    }
+  ],
+  "social_sentiment": [
+    {
+      "timestamp": "2025-08-06T18:56:23.492536",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 0,
+        "youtube": 0
+      },
+      "posts": [],
+      "sentiment_summary": {
+        "overall_sentiment": 0,
+        "positive_posts": 0,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 0,
+        "engagement_score": 0
+      }
+    },
+    {
+      "timestamp": "2025-08-06T19:07:39.242749",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 0,
+        "youtube": 0
+      },
+      "posts": [],
+      "sentiment_summary": {
+        "overall_sentiment": 0,
+        "positive_posts": 0,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 0,
+        "engagement_score": 0
+      }
+    },
+    {
+      "timestamp": "2025-08-06T19:18:50.555104",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 0,
+        "youtube": 0
+      },
+      "posts": [],
+      "sentiment_summary": {
+        "overall_sentiment": 0,
+        "positive_posts": 0,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 0,
+        "engagement_score": 0
+      }
+    },
+    {
+      "timestamp": "2025-08-06T19:30:04.411431",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 0,
+        "youtube": 0
+      },
+      "posts": [],
+      "sentiment_summary": {
+        "overall_sentiment": 0,
+        "positive_posts": 0,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 0,
+        "engagement_score": 0
+      }
+    },
+    {
+      "timestamp": "2025-08-06T19:40:40.408220",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 0,
+        "youtube": 0
+      },
+      "posts": [],
+      "sentiment_summary": {
+        "overall_sentiment": 0,
+        "positive_posts": 0,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 0,
+        "engagement_score": 0
+      }
+    },
+    {
+      "timestamp": "2025-08-06T19:51:16.178465",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 0,
+        "youtube": 0
+      },
+      "posts": [],
+      "sentiment_summary": {
+        "overall_sentiment": 0,
+        "positive_posts": 0,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 0,
+        "engagement_score": 0
+      }
+    }
+  ]
+}

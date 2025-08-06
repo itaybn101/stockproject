@@ -1,0 +1,3591 @@
+{
+  "last_updated": "2025-08-06T02:56:19.514375",
+  "stock_data": [
+    {
+      "source": "finnhub",
+      "price": 226.99,
+      "change": 0.4425,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.94,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T20:39:15.781095",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 226.99,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 226.9097,
+      "change": 0.407,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.94,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T20:49:51.697292",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 226.9097,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 226.98,
+      "change": 0.4381,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.94,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T21:00:27.720667",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 226.98,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 226.8,
+      "change": 0.3584,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.94,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T21:11:03.542523",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 226.8,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 226.37,
+      "change": 0.1681,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.94,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T21:21:39.132139",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 226.37,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.96,
+      "change": -0.0133,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.94,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T21:32:15.740931",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.96,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.9,
+      "change": -0.0398,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.94,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T21:42:51.489659",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.9,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.69,
+      "change": -0.1327,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.94,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T21:53:27.221228",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.69,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.65,
+      "change": -0.1504,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.94,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T22:04:03.664467",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.65,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.69,
+      "change": -0.1327,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.94,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T22:14:39.384719",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.69,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.97,
+      "change": -0.0088,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.94,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T22:25:15.182797",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.97,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.9,
+      "change": -0.0398,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.94,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T22:35:51.546546",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.9,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.87,
+      "change": -0.0531,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.94,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T22:46:27.329022",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.87,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.6,
+      "change": -0.1726,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.94,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T22:57:02.952471",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.6,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.92,
+      "change": -0.031,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.18,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T23:07:39.102120",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.92,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.92,
+      "change": -0.031,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.18,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T23:18:14.673457",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.92,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.92,
+      "change": -0.031,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.18,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T23:28:50.133159",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.92,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.92,
+      "change": -0.031,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.18,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T23:39:25.773769",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.92,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.92,
+      "change": -0.031,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.18,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T23:50:01.262310",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.92,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.92,
+      "change": -0.031,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.18,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-06T00:00:36.853042",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.92,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.92,
+      "change": -0.031,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.18,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-06T00:11:12.400679",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 226.089985,
+        "rsi": 48.4848484848477,
+        "macd": 0,
+        "bb_position": 0.4042000678270886,
+        "price_volatility": 0.09810198774744472,
+        "volume_trend": 0.0
+      },
+      "price_volatility": 0.09810198774744472,
+      "volume_trend": 0.0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.92,
+      "change": -0.031,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.18,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-06T00:21:48.078841",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 226.036485,
+        "rsi": 50.79365079365008,
+        "macd": 0,
+        "bb_position": 0.4259976989640168,
+        "price_volatility": 0.0949157521173364,
+        "volume_trend": 0.0
+      },
+      "price_volatility": 0.0949157521173364,
+      "volume_trend": 0.0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.92,
+      "change": -0.031,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.18,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-06T00:32:23.711078",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.98700000000002,
+        "rsi": 60.95238095238064,
+        "macd": 0,
+        "bb_position": 0.4505985672130695,
+        "price_volatility": 0.09550392662084407,
+        "volume_trend": 0.0
+      },
+      "price_volatility": 0.09550392662084407,
+      "volume_trend": 0.0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.92,
+      "change": -0.031,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.18,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-06T00:42:59.571953",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.93400000000003,
+        "rsi": 63.36633663366259,
+        "macd": 0,
+        "bb_position": 0.48606384854622353,
+        "price_volatility": 0.09599999999999793,
+        "volume_trend": 0.0
+      },
+      "price_volatility": 0.09599999999999793,
+      "volume_trend": 0.0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.92,
+      "change": -0.031,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.18,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-06T00:53:35.115959",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.89000000000004,
+        "rsi": 61.85567010309227,
+        "macd": 0,
+        "bb_position": 0.5487692066570882,
+        "price_volatility": 2.842170943040401e-14,
+        "volume_trend": 0.0
+      },
+      "price_volatility": 2.842170943040401e-14,
+      "volume_trend": 0.0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.92,
+      "change": -0.031,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.18,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-06T01:04:10.849157",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.8675,
+        "rsi": 46.37681159420207,
+        "macd": 0,
+        "bb_position": 0.6215030400936414,
+        "price_volatility": 2.842170943040401e-14,
+        "volume_trend": 0.0
+      },
+      "price_volatility": 2.842170943040401e-14,
+      "volume_trend": 0.0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.92,
+      "change": -0.031,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.18,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-06T01:14:46.349523",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.86550000000003,
+        "rsi": 51.61290322580497,
+        "macd": -0.13075769230769652,
+        "bb_position": 0.6277513742996323,
+        "price_volatility": 2.842170943040401e-14,
+        "volume_trend": 0.0
+      },
+      "price_volatility": 2.842170943040401e-14,
+      "volume_trend": 0.0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.92,
+      "change": -0.031,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.18,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-06T01:25:22.229817",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.86650000000003,
+        "rsi": 54.23728813559175,
+        "macd": -0.0896038461538069,
+        "bb_position": 0.6249250064016985,
+        "price_volatility": 2.842170943040401e-14,
+        "volume_trend": 0.0
+      },
+      "price_volatility": 2.842170943040401e-14,
+      "volume_trend": 0.0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.92,
+      "change": -0.031,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.18,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-06T01:36:22.068796",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.87800000000001,
+        "rsi": 100,
+        "macd": -0.051538461538456204,
+        "bb_position": 0.6054437978920623,
+        "price_volatility": 2.842170943040401e-14,
+        "volume_trend": 0.0
+      },
+      "price_volatility": 2.842170943040401e-14,
+      "volume_trend": 0.0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.92,
+      "change": -0.031,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.18,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-06T01:47:37.363530",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.89150000000004,
+        "rsi": 100,
+        "macd": -0.010769230769227534,
+        "bb_position": 0.5838365845675745,
+        "price_volatility": 2.842170943040401e-14,
+        "volume_trend": 0.0
+      },
+      "price_volatility": 2.842170943040401e-14,
+      "volume_trend": 0.0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.92,
+      "change": -0.031,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.18,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-06T01:58:52.408891",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.90300000000002,
+        "rsi": 100,
+        "macd": 0.023076923076899902,
+        "bb_position": 0.559506069928598,
+        "price_volatility": 2.842170943040401e-14,
+        "volume_trend": 0.0
+      },
+      "price_volatility": 2.842170943040401e-14,
+      "volume_trend": 0.0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.92,
+      "change": -0.031,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.18,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-06T02:10:07.951462",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.90050000000005,
+        "rsi": 100,
+        "macd": 0.04038461538462457,
+        "bb_position": 0.5697514835759545,
+        "price_volatility": 2.842170943040401e-14,
+        "volume_trend": 0.0
+      },
+      "price_volatility": 2.842170943040401e-14,
+      "volume_trend": 0.0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.92,
+      "change": -0.031,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.18,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-06T02:21:23.485104",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.90150000000003,
+        "rsi": 100,
+        "macd": 0.041923076923097824,
+        "bb_position": 0.5660528959197597,
+        "price_volatility": 2.842170943040401e-14,
+        "volume_trend": 0.0
+      },
+      "price_volatility": 2.842170943040401e-14,
+      "volume_trend": 0.0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.92,
+      "change": -0.031,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.18,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-06T02:32:38.167629",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.90400000000005,
+        "rsi": 100,
+        "macd": 0.041153846153832774,
+        "bb_position": 0.5573539334674033,
+        "price_volatility": 2.842170943040401e-14,
+        "volume_trend": 0.0
+      },
+      "price_volatility": 2.842170943040401e-14,
+      "volume_trend": 0.0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.92,
+      "change": -0.031,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.18,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-06T02:43:52.656246",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.92000000000002,
+        "rsi": 100,
+        "macd": 0.03230769230771102,
+        "bb_position": 0.25,
+        "price_volatility": 2.842170943040401e-14,
+        "volume_trend": 0.0
+      },
+      "price_volatility": 2.842170943040401e-14,
+      "volume_trend": 0.0
+    },
+    {
+      "source": "finnhub",
+      "price": 225.92,
+      "change": -0.031,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.18,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-06T02:55:08.642632",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 225.92000000000002,
+        "rsi": 100,
+        "macd": 0.02192307692305917,
+        "bb_position": 0.25,
+        "price_volatility": 2.842170943040401e-14,
+        "volume_trend": 0.0
+      },
+      "price_volatility": 2.842170943040401e-14,
+      "volume_trend": 0.0
+    }
+  ],
+  "news_data": [
+    {
+      "source": "NewsAPI",
+      "title": "Should You Buy Take-Two Interactive Software (TTWO) Stock Before Aug. 7? Here's What History Says",
+      "description": "In This Article:\nKey Points\n-\nTake-Two is set to publish results for the first quarter of its current fiscal year after the market closes on Aug. 7.\n-\nWhile some previous quarterly reports have resulted in sell-offs, the company's business performance has gen…",
+      "url": "https://biztoc.com/x/9786f0ebfb1ea8a2",
+      "published_at": "2025-08-04T16:54:15Z",
+      "source_name": "Biztoc.com",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-06T01:25:27.267276",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.020833333333333336,
+        "textblob_subjectivity": 0.47500000000000003,
+        "combined_score": 0.010416666666666668
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Wheel World, let me build weirder bikes",
+      "description": "I’ve been liking, even occasionally loving ghostly bicycle racer Wheel World, for several reasons. One, it’s relaxing enough for post-work decompression; two, it’s just competitive enough that I can enjoy winning without necessarily undermining point one; and…",
+      "url": "https://www.rockpapershotgun.com/wheel-world-let-me-build-weirder-bikes",
+      "published_at": "2025-08-04T16:18:14Z",
+      "source_name": "Rock Paper Shotgun",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-06T01:25:27.267276",
+      "sentiment": {
+        "vader_compound": 0.9546,
+        "vader_positive": 0.347,
+        "vader_negative": 0.026,
+        "vader_neutral": 0.627,
+        "textblob_polarity": 0.21428571428571427,
+        "textblob_subjectivity": 0.6,
+        "combined_score": 0.5844428571428572
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Lyrical Media establishes independent games publisher Lyrical Games",
+      "description": "Lyrical Media has announced the establishment of Lyrical Games, a privately funded game publisher committed to “empowering creators of high-quality indie games.” The company currently h…",
+      "url": "https://www.gematsu.com/2025/08/lyrical-media-establishes-independent-games-publisher-lyrical-games",
+      "published_at": "2025-08-04T16:13:19Z",
+      "source_name": "Gematsu",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-06T01:25:27.267276",
+      "sentiment": {
+        "vader_compound": 0.2732,
+        "vader_positive": 0.06,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.94,
+        "textblob_polarity": -0.08,
+        "textblob_subjectivity": 0.26,
+        "combined_score": 0.09659999999999999
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Producer Lyrical Media Launches New Game Publisher Led By Take-Two, UTA Alum Blake Rochkind",
+      "description": "Production company Lyrical Media is launching Lyrical Games a new, privately funded game publisher with its first three titles in production. Blake Rochkind, former Head of Business Development at Take-Two’s Private Division, will oversee Lyrical Games, which…",
+      "url": "http://deadline.com/2025/08/lyrical-media-launching-new-game-publisher-1236477949/",
+      "published_at": "2025-08-04T16:10:47Z",
+      "source_name": "Deadline",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-06T01:25:27.267276",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": -0.03465909090909092,
+        "textblob_subjectivity": 0.3490530303030303,
+        "combined_score": 0.08267045454545455
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Lyrical Media Launches Indie Video Game Publisher Led by UTA, Take Two Vet Blake Rochkind; Three Titles in Development (EXCLUSIVE)",
+      "description": "Alexander Black’s production company Lyrical Media has launched privately funded indie video game publisher Lyrical Games. The newly founded studio, which will be led by Private Division and UTA alum Blake Rochkind, already has three projects in production wi…",
+      "url": "https://variety.com/2025/gaming/news/lyrical-media-video-game-publisher-blake-rochkind-1236477225/",
+      "published_at": "2025-08-04T16:00:00Z",
+      "source_name": "Variety",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-06T01:25:27.267276",
+      "sentiment": {
+        "vader_compound": 0.4084,
+        "vader_positive": 0.061,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.939,
+        "textblob_polarity": -0.10378787878787879,
+        "textblob_subjectivity": 0.3047348484848485,
+        "combined_score": 0.25230606060606064
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-06T01:25:57.066959",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-06T01:25:57.066959",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-06T01:25:59.077079",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-06T01:25:59.077079",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T01:26:03.368182",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T01:26:03.368182",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T01:26:03.368182",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T01:26:03.368182",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-06T01:26:05.325759",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-06T01:26:05.325759",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-06T01:37:11.996241",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-06T01:37:11.996241",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-06T01:37:14.676310",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-06T01:37:14.676310",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T01:37:18.386569",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T01:37:18.386569",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T01:37:18.386569",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T01:37:18.386569",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-06T01:37:20.407546",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-06T01:37:20.407546",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-06T01:48:27.331757",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-06T01:48:27.331757",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-06T01:48:29.339426",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-06T01:48:29.339426",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T01:48:33.577632",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T01:48:33.577632",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T01:48:33.577632",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T01:48:33.577632",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-06T01:48:35.588639",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-06T01:48:35.588639",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-06T01:59:43.047884",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-06T01:59:43.047884",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-06T01:59:45.040565",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-06T01:59:45.040565",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T01:59:49.376874",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T01:59:49.376874",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T01:59:49.376874",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T01:59:49.376874",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-06T01:59:51.238965",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-06T01:59:51.238965",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-06T02:10:58.584357",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-06T02:10:58.584357",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-06T02:11:01.578141",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-06T02:11:01.578141",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T02:11:04.778790",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T02:11:04.778790",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T02:11:04.778790",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T02:11:04.778790",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-06T02:11:06.772476",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-06T02:11:06.772476",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-06T02:22:12.649455",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-06T02:22:12.649455",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-06T02:22:14.643897",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-06T02:22:14.643897",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T02:22:18.962752",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T02:22:18.962752",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T02:22:18.962752",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T02:22:18.962752",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-06T02:22:20.923511",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-06T02:22:20.923511",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-06T02:33:28.103115",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-06T02:33:28.103115",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-06T02:33:30.531173",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-06T02:33:30.531173",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T02:33:33.911463",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T02:33:33.911463",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T02:33:33.911463",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T02:33:33.911463",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-06T02:33:35.884467",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-06T02:33:35.884467",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-06T02:44:43.694345",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-06T02:44:43.694345",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-06T02:44:45.983684",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-06T02:44:45.983684",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T02:44:49.894480",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T02:44:49.894480",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T02:44:49.894480",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T02:44:49.894480",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-06T02:44:51.853642",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-06T02:44:51.853642",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-06T02:55:56.812074",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-06T02:55:56.812074",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-06T02:55:59.174404",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-06T02:55:59.174404",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T02:56:03.057802",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T02:56:03.057802",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-06T02:56:03.057802",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-06T02:56:03.057802",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-06T02:56:05.016602",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-06T02:56:05.016602",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    }
+  ],
+  "social_sentiment": [
+    {
+      "timestamp": "2025-08-05T20:39:49.338237",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 2,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 4.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T20:50:25.353818",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T21:01:01.160443",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T21:11:36.819830",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T21:22:13.396100",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T21:32:49.129043",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T21:43:24.935911",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T21:54:01.410867",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T22:04:36.998440",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T22:15:12.792754",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T22:25:49.220755",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T22:36:24.996440",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T22:47:00.682067",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T22:57:36.861876",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T23:08:12.433397",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T23:18:47.881220",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T23:29:23.482083",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T23:39:59.005212",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T23:50:34.575340",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-06T00:01:10.139095",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-06T00:11:45.813157",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-06T00:22:21.361932",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-06T00:32:57.290414",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-06T00:43:32.857234",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-06T00:54:08.511157",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-06T01:04:44.057137",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-06T01:15:19.936693",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-06T01:26:19.766868",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-06T01:37:34.950545",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-06T01:48:50.107554",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-06T02:00:05.705723",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-06T02:11:21.240761",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-06T02:22:35.466198",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-06T02:33:50.380541",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-06T02:45:06.391880",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 2,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        },
+        {
+          "platform": "Reddit",
+          "subreddit": "GTA6",
+          "username": "MrDremp",
+          "title": "Trailer 3 will be in 2 days lets go!",
+          "text": "I’m so hype for the new trailer 3 man!",
+          "timestamp": "2025-08-06T02:26:04",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 17,
+          "sentiment": {
+            "vader_compound": 0.0,
+            "vader_positive": 0.0,
+            "vader_negative": 0.0,
+            "vader_neutral": 1.0,
+            "textblob_polarity": 0.17045454545454544,
+            "textblob_subjectivity": 0.45454545454545453,
+            "combined_score": 0.08522727272727272
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.1442830808080808,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 1,
+        "total_posts": 2,
+        "engagement_score": 20.0,
+        "sentiment_distribution": {
+          "positive": 0.5,
+          "negative": 0.0,
+          "neutral": 0.5
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-06T02:56:19.514375",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 2,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        },
+        {
+          "platform": "Reddit",
+          "subreddit": "GTA6",
+          "username": "MrDremp",
+          "title": "Trailer 3 will be in 2 days lets go!",
+          "text": "I’m so hype for the new trailer 3 man!",
+          "timestamp": "2025-08-06T02:26:04",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 20,
+          "sentiment": {
+            "vader_compound": 0.0,
+            "vader_positive": 0.0,
+            "vader_negative": 0.0,
+            "vader_neutral": 1.0,
+            "textblob_polarity": 0.17045454545454544,
+            "textblob_subjectivity": 0.45454545454545453,
+            "combined_score": 0.08522727272727272
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.1442830808080808,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 1,
+        "total_posts": 2,
+        "engagement_score": 23.0,
+        "sentiment_distribution": {
+          "positive": 0.5,
+          "negative": 0.0,
+          "neutral": 0.5
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1635 @@
+{
+  "last_updated": "2025-08-05T18:22:44.847229",
+  "stock_data": [
+    {
+      "source": "finnhub",
+      "price": 227.16,
+      "change": 0.5177,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.94,
+      "market_cap": 41687.735199,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T17:07:58.903477",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 227.16,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 227.53,
+      "change": 0.6814,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.94,
+      "market_cap": 41687.735199,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T17:18:34.754962",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 227.53,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 227.63,
+      "change": 0.7257,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.94,
+      "market_cap": 41687.735199,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T17:29:10.880005",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 227.63,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 227.52,
+      "change": 0.677,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.94,
+      "market_cap": 41687.735199,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T17:39:46.613039",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 227.52,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 226.64,
+      "change": 0.2876,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.94,
+      "market_cap": 41687.735199,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T17:50:22.414582",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 226.64,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 226.782,
+      "change": 0.3505,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.94,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T18:00:58.238334",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 226.782,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 226.87,
+      "change": 0.3894,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.94,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T18:11:34.095400",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 226.87,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    },
+    {
+      "source": "finnhub",
+      "price": 226.875,
+      "change": 0.3916,
+      "volume": 1875325.0,
+      "high": 227.99,
+      "low": 225.41,
+      "open": 226.94,
+      "market_cap": 41778.124111108984,
+      "company_name": "Take-Two Interactive Software Inc",
+      "industry": "Media",
+      "timestamp": "2025-08-05T18:22:09.917230",
+      "sources_used": [
+        "finnhub",
+        "polygon"
+      ],
+      "data_quality": 2,
+      "primary_source": "finnhub",
+      "technical_indicators": {
+        "sma_20": 226.875,
+        "rsi": 50,
+        "macd": 0,
+        "bb_position": 0.5,
+        "price_volatility": 0,
+        "volume_trend": 0
+      },
+      "price_volatility": 0,
+      "volume_trend": 0
+    }
+  ],
+  "news_data": [
+    {
+      "source": "NewsAPI",
+      "title": "次世代機版『NBA(R) 2K26』の進化したゲームプレイを公開",
+      "description": "[テイクツー・インタラクティブ・ジャパン合同会社]\n[画像: https://prcdn.freetls.fastly.net/release_image/52167/171/52167-171-9616e607c113c702fc2e33c1559af4e0-1000x562.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000171.000052167.html",
+      "published_at": "2025-08-01T20:40:02Z",
+      "source_name": "Prtimes.jp",
+      "query": "TTWO",
+      "timestamp": "2025-08-05T17:50:31.430506",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-05T17:50:33.049392",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-05T17:50:33.049392",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-05T17:50:35.523392",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-05T17:50:35.523392",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T17:50:39.303995",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T17:50:39.303995",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T17:50:39.303995",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T17:50:39.303995",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-05T17:50:41.360561",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-05T17:50:41.360561",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "A Step-By-Step Guide To Creating An Effective eLearning Onboarding Program",
+      "description": "An engaging onboarding program sets the tone for employee success. Discover Kashida's human-centered, gamified approach to designing eLearning onboarding that fosters belonging, builds culture, and equips employees with the tools they need, simply and effecti…",
+      "url": "https://elearningindustry.com/a-step-by-step-guide-to-creating-an-effective-elearning-onboarding-program",
+      "published_at": "2025-08-04T15:00:02Z",
+      "source_name": "Elearningindustry.com",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-05T18:01:03.069170",
+      "sentiment": {
+        "vader_compound": 0.886,
+        "vader_positive": 0.218,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.782,
+        "textblob_polarity": 0.325,
+        "textblob_subjectivity": 0.4642857142857143,
+        "combined_score": 0.6055
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Got 6 hours? This AI training from Google and Goodwill can boost your resume today",
+      "description": "Want a free AI course that's fun, accessible, and full of practical value? Here's what the 2025 Google AI Essentials covers - and why it's worth sharing.",
+      "url": "https://www.zdnet.com/article/got-6-hours-this-ai-training-from-google-and-goodwill-can-boost-your-resume-today/",
+      "published_at": "2025-08-04T14:05:21Z",
+      "source_name": "ZDNet",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-05T18:01:03.069170",
+      "sentiment": {
+        "vader_compound": 0.9438,
+        "vader_positive": 0.34,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.66,
+        "textblob_polarity": 0.345,
+        "textblob_subjectivity": 0.40499999999999997,
+        "combined_score": 0.6444
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Got 6 hours? This free AI training from Google and Goodwill can boost your resume today",
+      "description": "Want a free AI course that's fun, accessible, and full of practical value? Here's what the 2025 Google AI Essentials covers - and why it's worth sharing.",
+      "url": "https://www.zdnet.com/article/got-6-hours-this-free-ai-training-from-google-and-goodwill-can-boost-your-resume-today/",
+      "published_at": "2025-08-04T14:05:00Z",
+      "source_name": "ZDNet",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-05T18:01:03.069170",
+      "sentiment": {
+        "vader_compound": 0.9635,
+        "vader_positive": 0.385,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.615,
+        "textblob_polarity": 0.3541666666666667,
+        "textblob_subjectivity": 0.47083333333333327,
+        "combined_score": 0.6588333333333334
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "How to Use the psql Command-Line Tool with Azure Database for PostgreSQL Flexible Server",
+      "description": "Learn how to install and use the psql command-line tool to connect to and manage Azure Database for PostgreSQL Flexible Server across macOS, Linux, and Windows.…\nThe post How to Use the psql Command-Line Tool with Azure Database for PostgreSQL Flexible Server…",
+      "url": "https://www.red-gate.com/simple-talk/databases/postgresql/using-the-psql-command-line-utility-to-work-with-azure-database-for-postgresql-flexible-server/",
+      "published_at": "2025-08-04T13:14:06Z",
+      "source_name": "Red-gate.com",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-05T18:01:03.069170",
+      "sentiment": {
+        "vader_compound": 0.5719,
+        "vader_positive": 0.097,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.903,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.28595
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Disney World Dropped an EXCLUSIVE $60 Ticket Deal…But Time Is Running Out!",
+      "description": "Grab this Disney World $60 ticket deal before it ends!\nThe post Disney World Dropped an EXCLUSIVE Ticket Deal…But Time Is Running Out! first appeared on the disney food blog.",
+      "url": "https://www.disneyfoodblog.com/2025/08/04/disney-world-dropped-an-exclusive-60-ticket-dealbut-time-is-running-out/",
+      "published_at": "2025-08-04T13:13:35Z",
+      "source_name": "disneyfoodblog.com",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-05T18:01:03.069170",
+      "sentiment": {
+        "vader_compound": 0.6533,
+        "vader_positive": 0.118,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.882,
+        "textblob_polarity": 0.25,
+        "textblob_subjectivity": 0.3333333333333333,
+        "combined_score": 0.55165
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Video Game Stocks To Consider – August 2nd",
+      "description": "Walmart, Target, Take-Two Interactive Software, Five Below, and TKO Group are the five Video Game stocks to watch today, according to MarketBeat’s stock screener tool. Video game stocks are shares of publicly traded companies that develop, publish, distribute…",
+      "url": "https://www.etfdailynews.com/2025/08/04/video-game-stocks-to-consider-august-2nd/",
+      "published_at": "2025-08-04T07:07:01Z",
+      "source_name": "ETF Daily News",
+      "query": "TTWO",
+      "timestamp": "2025-08-05T18:01:07.031210",
+      "sentiment": {
+        "vader_compound": 0.296,
+        "vader_positive": 0.047,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.953,
+        "textblob_polarity": -0.24000000000000005,
+        "textblob_subjectivity": 0.25333333333333335,
+        "combined_score": 0.02799999999999997
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Job market concerns take center stage as earnings season rolls on: What to watch this week",
+      "description": "Concerns over US economic growth have taken center stage despite a solid corporate earnings season from S&P 500 companies.",
+      "url": "https://finance.yahoo.com/news/job-market-concerns-take-center-stage-as-earnings-season-rolls-on-what-to-watch-this-week-113608612.html",
+      "published_at": "2025-08-03T11:36:08Z",
+      "source_name": "Yahoo Entertainment",
+      "query": "TTWO",
+      "timestamp": "2025-08-05T18:01:07.031210",
+      "sentiment": {
+        "vader_compound": 0.286,
+        "vader_positive": 0.07,
+        "vader_negative": 0.039,
+        "vader_neutral": 0.891,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.1,
+        "combined_score": 0.143
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Video Game Stocks Worth Watching – August 1st",
+      "description": "Walmart, Target, Take-Two Interactive Software, Five Below, TKO Group, Dolby Laboratories, and Funko are the seven Video Game stocks to watch today, according to MarketBeat’s stock screener tool. Video game stocks are shares of publicly traded companies that …",
+      "url": "https://www.etfdailynews.com/2025/08/03/video-game-stocks-worth-watching-august-1st/",
+      "published_at": "2025-08-03T08:06:54Z",
+      "source_name": "ETF Daily News",
+      "query": "TTWO",
+      "timestamp": "2025-08-05T18:01:07.031210",
+      "sentiment": {
+        "vader_compound": 0.4767,
+        "vader_positive": 0.084,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.916,
+        "textblob_polarity": -0.18,
+        "textblob_subjectivity": 0.2733333333333333,
+        "combined_score": 0.14835
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Video Game Stocks To Consider – July 31st",
+      "description": "Walmart, Target, and Take-Two Interactive Software are the three Video Game stocks to watch today, according to MarketBeat’s stock screener tool. Video game stocks are shares of publicly traded companies involved in developing, publishing or distributing vide…",
+      "url": "https://www.etfdailynews.com/2025/08/02/video-game-stocks-to-consider-july-31st/",
+      "published_at": "2025-08-02T08:38:59Z",
+      "source_name": "ETF Daily News",
+      "query": "TTWO",
+      "timestamp": "2025-08-05T18:01:07.031210",
+      "sentiment": {
+        "vader_compound": 0.296,
+        "vader_positive": 0.048,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.952,
+        "textblob_polarity": -0.30000000000000004,
+        "textblob_subjectivity": 0.3166666666666667,
+        "combined_score": -0.0020000000000000295
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "次世代機版『NBA(R) 2K26』の進化したゲームプレイを公開",
+      "description": "[テイクツー・インタラクティブ・ジャパン合同会社]\n[画像: https://prcdn.freetls.fastly.net/release_image/52167/171/52167-171-9616e607c113c702fc2e33c1559af4e0-1000x562.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000171.000052167.html",
+      "published_at": "2025-08-01T20:40:02Z",
+      "source_name": "Prtimes.jp",
+      "query": "TTWO",
+      "timestamp": "2025-08-05T18:01:07.031210",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-05T18:01:09.046161",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-05T18:01:09.046161",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-05T18:01:11.772325",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-05T18:01:11.772325",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T18:01:15.345763",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T18:01:15.345763",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T18:01:15.345763",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T18:01:15.345763",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-05T18:01:17.265271",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-05T18:01:17.265271",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "A Step-By-Step Guide To Creating An Effective eLearning Onboarding Program",
+      "description": "An engaging onboarding program sets the tone for employee success. Discover Kashida's human-centered, gamified approach to designing eLearning onboarding that fosters belonging, builds culture, and equips employees with the tools they need, simply and effecti…",
+      "url": "https://elearningindustry.com/a-step-by-step-guide-to-creating-an-effective-elearning-onboarding-program",
+      "published_at": "2025-08-04T15:00:02Z",
+      "source_name": "Elearningindustry.com",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-05T18:11:38.818061",
+      "sentiment": {
+        "vader_compound": 0.886,
+        "vader_positive": 0.218,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.782,
+        "textblob_polarity": 0.325,
+        "textblob_subjectivity": 0.4642857142857143,
+        "combined_score": 0.6055
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Got 6 hours? This AI training from Google and Goodwill can boost your resume today",
+      "description": "Want a free AI course that's fun, accessible, and full of practical value? Here's what the 2025 Google AI Essentials covers - and why it's worth sharing.",
+      "url": "https://www.zdnet.com/article/got-6-hours-this-ai-training-from-google-and-goodwill-can-boost-your-resume-today/",
+      "published_at": "2025-08-04T14:05:21Z",
+      "source_name": "ZDNet",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-05T18:11:38.818061",
+      "sentiment": {
+        "vader_compound": 0.9438,
+        "vader_positive": 0.34,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.66,
+        "textblob_polarity": 0.345,
+        "textblob_subjectivity": 0.40499999999999997,
+        "combined_score": 0.6444
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Got 6 hours? This free AI training from Google and Goodwill can boost your resume today",
+      "description": "Want a free AI course that's fun, accessible, and full of practical value? Here's what the 2025 Google AI Essentials covers - and why it's worth sharing.",
+      "url": "https://www.zdnet.com/article/got-6-hours-this-free-ai-training-from-google-and-goodwill-can-boost-your-resume-today/",
+      "published_at": "2025-08-04T14:05:00Z",
+      "source_name": "ZDNet",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-05T18:11:38.818061",
+      "sentiment": {
+        "vader_compound": 0.9635,
+        "vader_positive": 0.385,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.615,
+        "textblob_polarity": 0.3541666666666667,
+        "textblob_subjectivity": 0.47083333333333327,
+        "combined_score": 0.6588333333333334
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "How to Use the psql Command-Line Tool with Azure Database for PostgreSQL Flexible Server",
+      "description": "Learn how to install and use the psql command-line tool to connect to and manage Azure Database for PostgreSQL Flexible Server across macOS, Linux, and Windows.…\nThe post How to Use the psql Command-Line Tool with Azure Database for PostgreSQL Flexible Server…",
+      "url": "https://www.red-gate.com/simple-talk/databases/postgresql/using-the-psql-command-line-utility-to-work-with-azure-database-for-postgresql-flexible-server/",
+      "published_at": "2025-08-04T13:14:06Z",
+      "source_name": "Red-gate.com",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-05T18:11:38.818061",
+      "sentiment": {
+        "vader_compound": 0.5719,
+        "vader_positive": 0.097,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.903,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.28595
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Disney World Dropped an EXCLUSIVE $60 Ticket Deal…But Time Is Running Out!",
+      "description": "Grab this Disney World $60 ticket deal before it ends!\nThe post Disney World Dropped an EXCLUSIVE Ticket Deal…But Time Is Running Out! first appeared on the disney food blog.",
+      "url": "https://www.disneyfoodblog.com/2025/08/04/disney-world-dropped-an-exclusive-60-ticket-dealbut-time-is-running-out/",
+      "published_at": "2025-08-04T13:13:35Z",
+      "source_name": "disneyfoodblog.com",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-05T18:11:38.818061",
+      "sentiment": {
+        "vader_compound": 0.6533,
+        "vader_positive": 0.118,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.882,
+        "textblob_polarity": 0.25,
+        "textblob_subjectivity": 0.3333333333333333,
+        "combined_score": 0.55165
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Video Game Stocks To Consider – August 2nd",
+      "description": "Walmart, Target, Take-Two Interactive Software, Five Below, and TKO Group are the five Video Game stocks to watch today, according to MarketBeat’s stock screener tool. Video game stocks are shares of publicly traded companies that develop, publish, distribute…",
+      "url": "https://www.etfdailynews.com/2025/08/04/video-game-stocks-to-consider-august-2nd/",
+      "published_at": "2025-08-04T07:07:01Z",
+      "source_name": "ETF Daily News",
+      "query": "TTWO",
+      "timestamp": "2025-08-05T18:11:43.173587",
+      "sentiment": {
+        "vader_compound": 0.296,
+        "vader_positive": 0.047,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.953,
+        "textblob_polarity": -0.24000000000000005,
+        "textblob_subjectivity": 0.25333333333333335,
+        "combined_score": 0.02799999999999997
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Job market concerns take center stage as earnings season rolls on: What to watch this week",
+      "description": "Concerns over US economic growth have taken center stage despite a solid corporate earnings season from S&P 500 companies.",
+      "url": "https://finance.yahoo.com/news/job-market-concerns-take-center-stage-as-earnings-season-rolls-on-what-to-watch-this-week-113608612.html",
+      "published_at": "2025-08-03T11:36:08Z",
+      "source_name": "Yahoo Entertainment",
+      "query": "TTWO",
+      "timestamp": "2025-08-05T18:11:43.173587",
+      "sentiment": {
+        "vader_compound": 0.286,
+        "vader_positive": 0.07,
+        "vader_negative": 0.039,
+        "vader_neutral": 0.891,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.1,
+        "combined_score": 0.143
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Video Game Stocks Worth Watching – August 1st",
+      "description": "Walmart, Target, Take-Two Interactive Software, Five Below, TKO Group, Dolby Laboratories, and Funko are the seven Video Game stocks to watch today, according to MarketBeat’s stock screener tool. Video game stocks are shares of publicly traded companies that …",
+      "url": "https://www.etfdailynews.com/2025/08/03/video-game-stocks-worth-watching-august-1st/",
+      "published_at": "2025-08-03T08:06:54Z",
+      "source_name": "ETF Daily News",
+      "query": "TTWO",
+      "timestamp": "2025-08-05T18:11:43.173587",
+      "sentiment": {
+        "vader_compound": 0.4767,
+        "vader_positive": 0.084,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.916,
+        "textblob_polarity": -0.18,
+        "textblob_subjectivity": 0.2733333333333333,
+        "combined_score": 0.14835
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Video Game Stocks To Consider – July 31st",
+      "description": "Walmart, Target, and Take-Two Interactive Software are the three Video Game stocks to watch today, according to MarketBeat’s stock screener tool. Video game stocks are shares of publicly traded companies involved in developing, publishing or distributing vide…",
+      "url": "https://www.etfdailynews.com/2025/08/02/video-game-stocks-to-consider-july-31st/",
+      "published_at": "2025-08-02T08:38:59Z",
+      "source_name": "ETF Daily News",
+      "query": "TTWO",
+      "timestamp": "2025-08-05T18:11:43.173587",
+      "sentiment": {
+        "vader_compound": 0.296,
+        "vader_positive": 0.048,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.952,
+        "textblob_polarity": -0.30000000000000004,
+        "textblob_subjectivity": 0.3166666666666667,
+        "combined_score": -0.0020000000000000295
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "次世代機版『NBA(R) 2K26』の進化したゲームプレイを公開",
+      "description": "[テイクツー・インタラクティブ・ジャパン合同会社]\n[画像: https://prcdn.freetls.fastly.net/release_image/52167/171/52167-171-9616e607c113c702fc2e33c1559af4e0-1000x562.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000171.000052167.html",
+      "published_at": "2025-08-01T20:40:02Z",
+      "source_name": "Prtimes.jp",
+      "query": "TTWO",
+      "timestamp": "2025-08-05T18:11:43.173587",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-05T18:11:44.740598",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-05T18:11:44.740598",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-05T18:11:47.301652",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-05T18:11:47.301652",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T18:11:51.049948",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T18:11:51.049948",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T18:11:51.049948",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T18:11:51.049948",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-05T18:11:53.062927",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-05T18:11:53.062927",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Here's How Much $100 Invested In Take-Two Interactive 15 Years Ago Would Be Worth Today",
+      "description": "Take-Two Interactive TTWO has outperformed the market over the past 15 years by 11.2% on an annualized basis producing an average annual return of 23.36%. Currently, Take-Two Interactive has a market capitalization of $40.69 billion.\nBuying $100 In TTWO: If a…",
+      "url": "https://biztoc.com/x/8f5355bbfd216df1",
+      "published_at": "2025-08-04T15:12:57Z",
+      "source_name": "Biztoc.com",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-05T18:22:14.948089",
+      "sentiment": {
+        "vader_compound": 0.2263,
+        "vader_positive": 0.033,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.967,
+        "textblob_polarity": 0.02,
+        "textblob_subjectivity": 0.27,
+        "combined_score": 0.12315
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "A Step-By-Step Guide To Creating An Effective eLearning Onboarding Program",
+      "description": "An engaging onboarding program sets the tone for employee success. Discover Kashida's human-centered, gamified approach to designing eLearning onboarding that fosters belonging, builds culture, and equips employees with the tools they need, simply and effecti…",
+      "url": "https://elearningindustry.com/a-step-by-step-guide-to-creating-an-effective-elearning-onboarding-program",
+      "published_at": "2025-08-04T15:00:02Z",
+      "source_name": "Elearningindustry.com",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-05T18:22:14.948089",
+      "sentiment": {
+        "vader_compound": 0.886,
+        "vader_positive": 0.218,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.782,
+        "textblob_polarity": 0.325,
+        "textblob_subjectivity": 0.4642857142857143,
+        "combined_score": 0.6055
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "What's on Your Wrist? Our Readers' Top Wearable Picks for 2025 Revealed",
+      "description": "In our latest Readers' Choice survey, our audience weighs in on the best wearable tech for health, fitness, and everyday life. Find out which brands receive your highest (and lowest) ratings.\nWe're reviving our Readers' Choice survey for wearables this year f…",
+      "url": "https://uk.pcmag.com/news/159415/whats-on-your-wrist-our-readers-top-wearable-picks-for-2025-revealed",
+      "published_at": "2025-08-04T14:51:57Z",
+      "source_name": "PCMag.com",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-05T18:22:14.948089",
+      "sentiment": {
+        "vader_compound": 0.6705,
+        "vader_positive": 0.133,
+        "vader_negative": 0.043,
+        "vader_neutral": 0.824,
+        "textblob_polarity": 0.45,
+        "textblob_subjectivity": 0.575,
+        "combined_score": 0.56025
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Got 6 hours? This AI training from Google and Goodwill can boost your resume today",
+      "description": "Want a free AI course that's fun, accessible, and full of practical value? Here's what the 2025 Google AI Essentials covers - and why it's worth sharing.",
+      "url": "https://www.zdnet.com/article/got-6-hours-this-ai-training-from-google-and-goodwill-can-boost-your-resume-today/",
+      "published_at": "2025-08-04T14:05:21Z",
+      "source_name": "ZDNet",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-05T18:22:14.948089",
+      "sentiment": {
+        "vader_compound": 0.9438,
+        "vader_positive": 0.34,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.66,
+        "textblob_polarity": 0.345,
+        "textblob_subjectivity": 0.40499999999999997,
+        "combined_score": 0.6444
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Got 6 hours? This free AI training from Google and Goodwill can boost your resume today",
+      "description": "Want a free AI course that's fun, accessible, and full of practical value? Here's what the 2025 Google AI Essentials covers - and why it's worth sharing.",
+      "url": "https://www.zdnet.com/article/got-6-hours-this-free-ai-training-from-google-and-goodwill-can-boost-your-resume-today/",
+      "published_at": "2025-08-04T14:05:00Z",
+      "source_name": "ZDNet",
+      "query": "Take-Two Interactive",
+      "timestamp": "2025-08-05T18:22:14.948089",
+      "sentiment": {
+        "vader_compound": 0.9635,
+        "vader_positive": 0.385,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.615,
+        "textblob_polarity": 0.3541666666666667,
+        "textblob_subjectivity": 0.47083333333333327,
+        "combined_score": 0.6588333333333334
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Video Game Stocks To Consider – August 2nd",
+      "description": "Walmart, Target, Take-Two Interactive Software, Five Below, and TKO Group are the five Video Game stocks to watch today, according to MarketBeat’s stock screener tool. Video game stocks are shares of publicly traded companies that develop, publish, distribute…",
+      "url": "https://www.etfdailynews.com/2025/08/04/video-game-stocks-to-consider-august-2nd/",
+      "published_at": "2025-08-04T07:07:01Z",
+      "source_name": "ETF Daily News",
+      "query": "TTWO",
+      "timestamp": "2025-08-05T18:22:19.016041",
+      "sentiment": {
+        "vader_compound": 0.296,
+        "vader_positive": 0.047,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.953,
+        "textblob_polarity": -0.24000000000000005,
+        "textblob_subjectivity": 0.25333333333333335,
+        "combined_score": 0.02799999999999997
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Job market concerns take center stage as earnings season rolls on: What to watch this week",
+      "description": "Concerns over US economic growth have taken center stage despite a solid corporate earnings season from S&P 500 companies.",
+      "url": "https://finance.yahoo.com/news/job-market-concerns-take-center-stage-as-earnings-season-rolls-on-what-to-watch-this-week-113608612.html",
+      "published_at": "2025-08-03T11:36:08Z",
+      "source_name": "Yahoo Entertainment",
+      "query": "TTWO",
+      "timestamp": "2025-08-05T18:22:19.016041",
+      "sentiment": {
+        "vader_compound": 0.286,
+        "vader_positive": 0.07,
+        "vader_negative": 0.039,
+        "vader_neutral": 0.891,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.1,
+        "combined_score": 0.143
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Video Game Stocks Worth Watching – August 1st",
+      "description": "Walmart, Target, Take-Two Interactive Software, Five Below, TKO Group, Dolby Laboratories, and Funko are the seven Video Game stocks to watch today, according to MarketBeat’s stock screener tool. Video game stocks are shares of publicly traded companies that …",
+      "url": "https://www.etfdailynews.com/2025/08/03/video-game-stocks-worth-watching-august-1st/",
+      "published_at": "2025-08-03T08:06:54Z",
+      "source_name": "ETF Daily News",
+      "query": "TTWO",
+      "timestamp": "2025-08-05T18:22:19.016041",
+      "sentiment": {
+        "vader_compound": 0.4767,
+        "vader_positive": 0.084,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.916,
+        "textblob_polarity": -0.18,
+        "textblob_subjectivity": 0.2733333333333333,
+        "combined_score": 0.14835
+      }
+    },
+    {
+      "source": "NewsAPI",
+      "title": "Video Game Stocks To Consider – July 31st",
+      "description": "Walmart, Target, and Take-Two Interactive Software are the three Video Game stocks to watch today, according to MarketBeat’s stock screener tool. Video game stocks are shares of publicly traded companies involved in developing, publishing or distributing vide…",
+      "url": "https://www.etfdailynews.com/2025/08/02/video-game-stocks-to-consider-july-31st/",
+      "published_at": "2025-08-02T08:38:59Z",
+      "source_name": "ETF Daily News",
+      "query": "TTWO",
+      "timestamp": "2025-08-05T18:22:19.016041",
+      "sentiment": {
+        "vader_compound": 0.296,
+        "vader_positive": 0.048,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.952,
+        "textblob_polarity": -0.30000000000000004,
+        "textblob_subjectivity": 0.3166666666666667,
+        "combined_score": -0.0020000000000000295
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-05T18:22:20.492874",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-05T18:22:20.492874",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-05T18:22:23.458722",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-05T18:22:23.458722",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T18:22:26.774807",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T18:22:26.774807",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T18:22:26.774807",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T18:22:26.774807",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-05T18:22:28.872832",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-05T18:22:28.872832",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    }
+  ],
+  "social_sentiment": [
+    {
+      "timestamp": "2025-08-05T17:08:32.435009",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 1,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 2.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T17:19:08.506881",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 1,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 2.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T17:29:44.259675",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 2,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 1,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        },
+        {
+          "platform": "Reddit",
+          "subreddit": "gaming",
+          "username": "RevolutionaryEcho850",
+          "title": "Ubisoft Gave My Hacked Account Back to the Thief — And Is Now Punishing Me for Trying to Get It Back",
+          "text": "I'm beyond frustrated with how Ubisoft Support is handling my hacked account situation, and I want to warn others who may go through the same nightmare.\n\nMy Ubisoft account was recently hacked. The attacker changed the email address associated with the account, and I immediately contacted Ubisoft Support with clear and detailed evidence that I was the original owner. I provided proof of past purchases, device information, old account activity - everything they usually ask for.\n\nDespite that, Ubisoft Support treated the situation as if I just \"forgot my password.\" They literally sent the account recovery link to the hacker's email, allowing them to keep full control of my account. I had no access to the email anymore, and yet support kept acting like I was the one making a mistake.\n\nTo make it worse, every time I try to follow up or clarify my case, they issue a \"strike\" against me. Apparently, after 5 strikes, they block you from opening any future support cases. So now I'm being punished just for trying to regain control of my stolen account, while the hacker is enjoying my purchases and data freely.\n\nI'm not in the EU, so I can't officially file a GDPR complaint - but Ubisoft's negligent handling of personal data and account security clearly violates their own privacy policy. Their current system not only fails to protect users, but it actively works against victims of hacking, helping attackers instead.\n\nAt this point, I've emailed their Data Privacy team (privacy@ubisoft.com) and I'm considering making this public on social platforms as well. If anyone else has gone through this - or knows how to actually get Ubisoft to take this seriously - please let me know.\n\nMy username was DONKeyBOKcHOY and it was tied with my steam account. I told them about this but they are just more than idiots. They keep saying u are not the owner despite of telling them all of this.\n\nThis whole experience has completely destroyed my trust in Ubisoft's support system. For a company of this size, this kind of treatment is disgraceful.\n\nI had two games on my account - Breakpoint and division 2",
+          "timestamp": "2025-08-05T17:27:30",
+          "upvotes": 7,
+          "downvotes": 0,
+          "comments": 0,
+          "sentiment": {
+            "vader_compound": 0.2174,
+            "vader_positive": 0.113,
+            "vader_negative": 0.118,
+            "vader_neutral": 0.77,
+            "textblob_polarity": 0.0040476190476190456,
+            "textblob_subjectivity": 0.4076190476190476,
+            "combined_score": 0.11072380952380953
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.1570313492063492,
+        "positive_posts": 2,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 2,
+        "engagement_score": 4.5,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T17:40:20.098003",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 2,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 1,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        },
+        {
+          "platform": "Reddit",
+          "subreddit": "gaming",
+          "username": "RevolutionaryEcho850",
+          "title": "Ubisoft Gave My Hacked Account Back to the Thief — And Is Now Punishing Me for Trying to Get It Back",
+          "text": "I'm beyond frustrated with how Ubisoft Support is handling my hacked account situation, and I want to warn others who may go through the same nightmare.\n\nMy Ubisoft account was recently hacked. The attacker changed the email address associated with the account, and I immediately contacted Ubisoft Support with clear and detailed evidence that I was the original owner. I provided proof of past purchases, device information, old account activity - everything they usually ask for.\n\nDespite that, Ubisoft Support treated the situation as if I just \"forgot my password.\" They literally sent the account recovery link to the hacker's email, allowing them to keep full control of my account. I had no access to the email anymore, and yet support kept acting like I was the one making a mistake.\n\nTo make it worse, every time I try to follow up or clarify my case, they issue a \"strike\" against me. Apparently, after 5 strikes, they block you from opening any future support cases. So now I'm being punished just for trying to regain control of my stolen account, while the hacker is enjoying my purchases and data freely.\n\nI'm not in the EU, so I can't officially file a GDPR complaint - but Ubisoft's negligent handling of personal data and account security clearly violates their own privacy policy. Their current system not only fails to protect users, but it actively works against victims of hacking, helping attackers instead.\n\nAt this point, I've emailed their Data Privacy team (privacy@ubisoft.com) and I'm considering making this public on social platforms as well. If anyone else has gone through this - or knows how to actually get Ubisoft to take this seriously - please let me know.\n\nMy username was DONKeyBOKcHOY and it was tied with my steam account. I told them about this but they are just more than idiots. They keep saying u are not the owner despite of telling them all of this.\n\nThis whole experience has completely destroyed my trust in Ubisoft's support system. For a company of this size, this kind of treatment is disgraceful.\n\nI had two games on my account - Breakpoint and division 2",
+          "timestamp": "2025-08-05T17:27:30",
+          "upvotes": 317,
+          "downvotes": 0,
+          "comments": 34,
+          "sentiment": {
+            "vader_compound": 0.2174,
+            "vader_positive": 0.113,
+            "vader_negative": 0.118,
+            "vader_neutral": 0.77,
+            "textblob_polarity": 0.0040476190476190456,
+            "textblob_subjectivity": 0.4076190476190476,
+            "combined_score": 0.11072380952380953
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.1570313492063492,
+        "positive_posts": 2,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 2,
+        "engagement_score": 193.5,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T17:50:55.897855",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 2,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 1,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        },
+        {
+          "platform": "Reddit",
+          "subreddit": "gaming",
+          "username": "RevolutionaryEcho850",
+          "title": "Ubisoft Gave My Hacked Account Back to the Thief — And Is Now Punishing Me for Trying to Get It Back",
+          "text": "I'm beyond frustrated with how Ubisoft Support is handling my hacked account situation, and I want to warn others who may go through the same nightmare.\n\nMy Ubisoft account was recently hacked. The attacker changed the email address associated with the account, and I immediately contacted Ubisoft Support with clear and detailed evidence that I was the original owner. I provided proof of past purchases, device information, old account activity - everything they usually ask for.\n\nDespite that, Ubisoft Support treated the situation as if I just \"forgot my password.\" They literally sent the account recovery link to the hacker's email, allowing them to keep full control of my account. I had no access to the email anymore, and yet support kept acting like I was the one making a mistake.\n\nTo make it worse, every time I try to follow up or clarify my case, they issue a \"strike\" against me. Apparently, after 5 strikes, they block you from opening any future support cases. So now I'm being punished just for trying to regain control of my stolen account, while the hacker is enjoying my purchases and data freely.\n\nI'm not in the EU, so I can't officially file a GDPR complaint - but Ubisoft's negligent handling of personal data and account security clearly violates their own privacy policy. Their current system not only fails to protect users, but it actively works against victims of hacking, helping attackers instead.\n\nAt this point, I've emailed their Data Privacy team (privacy@ubisoft.com) and I'm considering making this public on social platforms as well. If anyone else has gone through this - or knows how to actually get Ubisoft to take this seriously - please let me know.\n\nMy username was DONKeyBOKcHOY and it was tied with my steam account. I told them about this but they are just more than idiots. They keep saying u are not the owner despite of telling them all of this.\n\nThis whole experience has completely destroyed my trust in Ubisoft's support system. For a company of this size, this kind of treatment is disgraceful.\n\nI had two games on my account - Breakpoint and division 2",
+          "timestamp": "2025-08-05T17:27:30",
+          "upvotes": 981,
+          "downvotes": 0,
+          "comments": 95,
+          "sentiment": {
+            "vader_compound": 0.2174,
+            "vader_positive": 0.113,
+            "vader_negative": 0.118,
+            "vader_neutral": 0.77,
+            "textblob_polarity": 0.0040476190476190456,
+            "textblob_subjectivity": 0.4076190476190476,
+            "combined_score": 0.11072380952380953
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.1570313492063492,
+        "positive_posts": 2,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 2,
+        "engagement_score": 586.5,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T18:01:31.780621",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 2,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 1,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        },
+        {
+          "platform": "Reddit",
+          "subreddit": "gaming",
+          "username": "RevolutionaryEcho850",
+          "title": "Ubisoft Gave My Hacked Account Back to the Thief — And Is Now Punishing Me for Trying to Get It Back",
+          "text": "I'm beyond frustrated with how Ubisoft Support is handling my hacked account situation, and I want to warn others who may go through the same nightmare.\n\nMy Ubisoft account was recently hacked. The attacker changed the email address associated with the account, and I immediately contacted Ubisoft Support with clear and detailed evidence that I was the original owner. I provided proof of past purchases, device information, old account activity - everything they usually ask for.\n\nDespite that, Ubisoft Support treated the situation as if I just \"forgot my password.\" They literally sent the account recovery link to the hacker's email, allowing them to keep full control of my account. I had no access to the email anymore, and yet support kept acting like I was the one making a mistake.\n\nTo make it worse, every time I try to follow up or clarify my case, they issue a \"strike\" against me. Apparently, after 5 strikes, they block you from opening any future support cases. So now I'm being punished just for trying to regain control of my stolen account, while the hacker is enjoying my purchases and data freely.\n\nI'm not in the EU, so I can't officially file a GDPR complaint - but Ubisoft's negligent handling of personal data and account security clearly violates their own privacy policy. Their current system not only fails to protect users, but it actively works against victims of hacking, helping attackers instead.\n\nAt this point, I've emailed their Data Privacy team (privacy@ubisoft.com) and I'm considering making this public on social platforms as well. If anyone else has gone through this - or knows how to actually get Ubisoft to take this seriously - please let me know.\n\nMy username was DONKeyBOKcHOY and it was tied with my steam account. I told them about this but they are just more than idiots. They keep saying u are not the owner despite of telling them all of this.\n\nThis whole experience has completely destroyed my trust in Ubisoft's support system. For a company of this size, this kind of treatment is disgraceful.\n\nI had two games on my account - Breakpoint and division 2",
+          "timestamp": "2025-08-05T17:27:30",
+          "upvotes": 1645,
+          "downvotes": 0,
+          "comments": 126,
+          "sentiment": {
+            "vader_compound": 0.2174,
+            "vader_positive": 0.113,
+            "vader_negative": 0.118,
+            "vader_neutral": 0.77,
+            "textblob_polarity": 0.0040476190476190456,
+            "textblob_subjectivity": 0.4076190476190476,
+            "combined_score": 0.11072380952380953
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.1570313492063492,
+        "positive_posts": 2,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 2,
+        "engagement_score": 949.5,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T18:12:07.585331",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 2,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 1,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        },
+        {
+          "platform": "Reddit",
+          "subreddit": "gaming",
+          "username": "RevolutionaryEcho850",
+          "title": "Ubisoft Gave My Hacked Account Back to the Thief — And Is Now Punishing Me for Trying to Get It Back",
+          "text": "I'm beyond frustrated with how Ubisoft Support is handling my hacked account situation, and I want to warn others who may go through the same nightmare.\n\nMy Ubisoft account was recently hacked. The attacker changed the email address associated with the account, and I immediately contacted Ubisoft Support with clear and detailed evidence that I was the original owner. I provided proof of past purchases, device information, old account activity - everything they usually ask for.\n\nDespite that, Ubisoft Support treated the situation as if I just \"forgot my password.\" They literally sent the account recovery link to the hacker's email, allowing them to keep full control of my account. I had no access to the email anymore, and yet support kept acting like I was the one making a mistake.\n\nTo make it worse, every time I try to follow up or clarify my case, they issue a \"strike\" against me. Apparently, after 5 strikes, they block you from opening any future support cases. So now I'm being punished just for trying to regain control of my stolen account, while the hacker is enjoying my purchases and data freely.\n\nI'm not in the EU, so I can't officially file a GDPR complaint - but Ubisoft's negligent handling of personal data and account security clearly violates their own privacy policy. Their current system not only fails to protect users, but it actively works against victims of hacking, helping attackers instead.\n\nAt this point, I've emailed their Data Privacy team (privacy@ubisoft.com) and I'm considering making this public on social platforms as well. If anyone else has gone through this - or knows how to actually get Ubisoft to take this seriously - please let me know.\n\nMy username was DONKeyBOKcHOY and it was tied with my steam account. I told them about this but they are just more than idiots. They keep saying u are not the owner despite of telling them all of this.\n\nThis whole experience has completely destroyed my trust in Ubisoft's support system. For a company of this size, this kind of treatment is disgraceful.\n\nI had two games on my account - Breakpoint and division 2",
+          "timestamp": "2025-08-05T17:27:30",
+          "upvotes": 2288,
+          "downvotes": 0,
+          "comments": 161,
+          "sentiment": {
+            "vader_compound": 0.2174,
+            "vader_positive": 0.113,
+            "vader_negative": 0.118,
+            "vader_neutral": 0.77,
+            "textblob_polarity": 0.0040476190476190456,
+            "textblob_subjectivity": 0.4076190476190476,
+            "combined_score": 0.11072380952380953
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.1570313492063492,
+        "positive_posts": 2,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 2,
+        "engagement_score": 1306.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T18:22:44.846278",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 1,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 2.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    }
+  ]
+}

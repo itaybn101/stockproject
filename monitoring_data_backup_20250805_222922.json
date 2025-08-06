@@ -1,0 +1,1474 @@
+{
+  "last_updated": "2025-08-05T22:28:37.966851",
+  "stock_data": [],
+  "news_data": [
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-05T20:54:15.261946",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-05T20:54:15.261946",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-05T20:54:17.528079",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-05T20:54:17.528079",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T20:54:21.155059",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T20:54:21.155059",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T20:54:21.155059",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T20:54:21.155059",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-05T20:54:23.208911",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-05T20:54:23.208911",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-05T21:04:41.316385",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-05T21:04:41.316385",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-05T21:04:43.358258",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-05T21:04:43.358258",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T21:04:47.664266",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T21:04:47.664266",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T21:04:47.664266",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T21:04:47.664266",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-05T21:04:49.654127",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-05T21:04:49.654127",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-05T21:15:07.759881",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-05T21:15:07.759881",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-05T21:15:09.771556",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-05T21:15:09.771556",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T21:15:14.077952",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T21:15:14.077952",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T21:15:14.077952",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T21:15:14.077952",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-05T21:15:16.606203",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-05T21:15:16.606203",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-05T21:25:34.650016",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-05T21:25:34.650016",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-05T21:25:36.699213",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-05T21:25:36.699213",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T21:25:41.189102",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T21:25:41.189102",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T21:25:41.190098",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T21:25:41.190098",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-05T21:25:43.310850",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-05T21:25:43.310850",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-05T21:36:01.486785",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-05T21:36:01.486785",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-05T21:36:03.500829",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-05T21:36:03.500829",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T21:36:07.732122",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T21:36:07.732122",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T21:36:07.732122",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T21:36:07.732122",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-05T21:36:09.724225",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-05T21:36:09.724225",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-05T21:46:27.761980",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-05T21:46:27.761980",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-05T21:46:29.911608",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-05T21:46:29.911608",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T21:46:34.077690",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T21:46:34.077690",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T21:46:34.077690",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T21:46:34.077690",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-05T21:46:36.588031",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-05T21:46:36.588031",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-05T21:56:54.920405",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-05T21:56:54.920405",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-05T21:56:56.799992",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-05T21:56:56.799992",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T21:57:00.948342",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T21:57:00.948342",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T21:57:00.948342",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T21:57:00.948342",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-05T21:57:02.952003",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-05T21:57:02.952003",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-05T22:07:21.099788",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-05T22:07:21.099788",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-05T22:07:23.088872",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-05T22:07:23.088872",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T22:07:27.414361",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T22:07:27.414361",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T22:07:27.414361",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T22:07:27.414361",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-05T22:07:29.785671",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-05T22:07:29.785671",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-05T22:17:48.179558",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-05T22:17:48.179558",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-05T22:17:50.222111",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-05T22:17:50.222111",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T22:17:54.475742",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T22:17:54.475742",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T22:17:54.475742",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T22:17:54.475742",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-05T22:17:57.070539",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-05T22:17:57.070539",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    },
+    {
+      "source": "Take-Two Official",
+      "title": "Parents: You Can Control How Your Kids Play Games",
+      "description": "Learn More",
+      "url": "https://www.take2games.com/",
+      "published_at": "2025-08-05T22:28:15.152465",
+      "source_name": "Take-Two Interactive",
+      "query": "official_website",
+      "timestamp": "2025-08-05T22:28:15.152465",
+      "sentiment": {
+        "vader_compound": 0.34,
+        "vader_positive": 0.194,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.806,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 0.5,
+        "combined_score": 0.42000000000000004
+      }
+    },
+    {
+      "source": "Take-Two IR",
+      "title": "Policy for Reporting Misconduct",
+      "description": "Policies & Conduct",
+      "url": "https://ir.take2games.com/static-files/e5c88bd3-3266-4dbd-869b-7cd5ca14cfb9",
+      "published_at": "2025-08-05T22:28:17.338221",
+      "source_name": "Take-Two Interactive",
+      "query": "ir_news",
+      "timestamp": "2025-08-05T22:28:17.338221",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "CIVILIZATION VII",
+      "description": "Official Site",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T22:28:21.542390",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T22:28:21.542390",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.0
+      }
+    },
+    {
+      "source": "2K Games",
+      "title": "NBA 2K26: Gameplay Courtside Report",
+      "description": "July 31, 2025",
+      "url": "https://2k.com/",
+      "published_at": "2025-08-05T22:28:21.542390",
+      "source_name": "2K Games",
+      "query": "2k_news",
+      "timestamp": "2025-08-05T22:28:21.542390",
+      "sentiment": {
+        "vader_compound": 0.0,
+        "vader_positive": 0.0,
+        "vader_negative": 0.0,
+        "vader_neutral": 1.0,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "combined_score": 0.1
+      }
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 (Grand Theft Auto 6) – הטריילר הרשמי 2",
+      "description": "",
+      "url": "https://www.ign.com/",
+      "published_at": "2025-08-05T22:28:23.441849",
+      "source_name": "IGN",
+      "query": "gaming_news",
+      "timestamp": "2025-08-05T22:28:23.441849",
+      "sentiment": {
+        "vader_compound": 0.4588,
+        "vader_positive": 0.25,
+        "vader_negative": 0.0,
+        "vader_neutral": 0.75,
+        "textblob_polarity": 0.5,
+        "textblob_subjectivity": 1.0,
+        "combined_score": 0.4794
+      }
+    }
+  ],
+  "social_sentiment": [
+    {
+      "timestamp": "2025-08-05T20:33:44.726061",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 2,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 4.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T20:44:11.331220",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T20:54:37.726120",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T21:05:04.193748",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T21:15:31.139962",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T21:25:57.927548",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T21:36:24.245461",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T21:46:51.078401",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T21:57:17.456729",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T22:07:44.505149",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T22:18:11.627067",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    },
+    {
+      "timestamp": "2025-08-05T22:28:37.965859",
+      "platforms": {
+        "twitter": 0,
+        "reddit": 1,
+        "youtube": 0
+      },
+      "posts": [
+        {
+          "platform": "Reddit",
+          "subreddit": "investing",
+          "username": "Confident-Parking458",
+          "title": "SPDR MSCI ACWI vs Vanguard FTSE All-World (via InvestEngine), which would you go for?",
+          "text": "Hi all. I’m a 22 year old who has, over the past few years, been taking control of my finances to set myself up for the future.\n\nAfter thorough research on platforms, I’m planning to invest long-term through InvestEngine, using a stocks and shares ISA and SIPP. Initial contribution of £300/month (£150 each) and increasing this over time (every year by £50-£100 in each until happy).\n\nThe main two I’ve been looking at are SPDR MSCI ACWI (ACWI, 0.12% TER,  IE00B44Z5B48) and Vanguard FTSE All-World (VWRP, 0.22% TER, IE00BK5BQT80). I’ve also been considering Invesco FTSE All-World (FWRG, TER 0.15%, IE000716YHJ7). I’m also open to ANY suggestions. \n\nMy goal is simple long-term growth, 100% stocks, accumulating, global diversification. \n\nI understand VWRP has more holdings (3,600 vs 2,200) and includes more mid-caps than SSAC. Though I know mid-caps have historically outperformed, I’m not sure how significant that is here, since they only make up a portion of the ETF.\n\nIn turn, I’d end up with a slightly more diversified portfolio with VWRP, but not sure if that’s enough to justify the higher 0.22%? \n\nI’m leaning towards SSAC due to the lower fee, but just wanted to run it through this sub before I do. It just seems as if SPDR isn’t on the radar, wondering if I’m missing something? \n\nI may have made a few mistakes in this post, so please let me know if anything I’ve mentioned isn’t correct! Thanks in advance, looking forward to hearing your thoughts. \n",
+          "timestamp": "2025-08-05T13:23:48",
+          "upvotes": 0,
+          "downvotes": 0,
+          "comments": 3,
+          "sentiment": {
+            "vader_compound": 0.3289,
+            "vader_positive": 0.049,
+            "vader_negative": 0.054,
+            "vader_neutral": 0.898,
+            "textblob_polarity": 0.07777777777777778,
+            "textblob_subjectivity": 0.4059689153439154,
+            "combined_score": 0.2033388888888889
+          }
+        }
+      ],
+      "sentiment_summary": {
+        "overall_sentiment": 0.2033388888888889,
+        "positive_posts": 1,
+        "negative_posts": 0,
+        "neutral_posts": 0,
+        "total_posts": 1,
+        "engagement_score": 6.0,
+        "sentiment_distribution": {
+          "positive": 1.0,
+          "negative": 0.0,
+          "neutral": 0.0
+        }
+      }
+    }
+  ]
+}
